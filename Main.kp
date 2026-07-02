@@ -1,0 +1,13 @@
+iniciar-programa
+    inicia-ejecucion
+        mientras frente-bloqueado hacer
+        	inicio
+            gira-izquierda;
+        	fin;
+            si frente-libre entonces
+            	inicio
+                avanza;
+              	fin;
+        apagate;
+    termina-ejecucion
+finalizar-programa
